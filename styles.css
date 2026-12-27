@@ -45,7 +45,7 @@ body {
     min-height: 100vh;
     margin: 2rem auto;
     border-radius: 2rem;
-    padding: 2rem;
+    padding: 3rem 2rem;
     background: var(--white);
 }
 
@@ -125,7 +125,7 @@ body {
 }
 
 .row {
-    border-bottom: 1px solid var(--stone600);
+    border-bottom: 1px solid var(--stone100);
     padding: 1rem 1rem 1rem 2.5rem;
     display: flex;
     justify-content: space-between;
@@ -148,4 +148,68 @@ body {
     font-weight: var(--weight700);
     text-align: left;
     flex: 1;
+}
+
+
+@media (max-width: 376px) {
+    .main-container {
+        margin: unset;
+        padding: unset;
+        border-radius: unset;
+        padding-bottom: 2rem;
+    }
+    .banner-image {
+        width: 100%;
+        border-radius: unset;
+    }
+    .title {
+        font-size: 2rem;
+        font-weight: var(--weight400);
+        padding: 2rem;
+        line-height: 2rem;
+        margin-bottom: 1rem;
+        padding-bottom: unset;
+    }
+    #meal-description {
+        font-size: 0.94rem;
+        font-family: var(--fontOutfit);
+        color: var(--stone600);
+        padding: 0 2rem;
+        margin-bottom: 1rem;
+    }
+    #prep-time-container {
+        margin: 2rem;
+    }
+    #prep-title {
+        font-size: 1rem;
+    }
+    .prep-list {
+        font-size: 1rem;
+        color: var(--stone600);
+        line-height: 2rem;
+        padding-left: 1rem;
+    }
+    .section-title {
+        font-size: 2rem;
+        padding: 2rem;
+    }
+    .ingredient-list {
+        font-size: 1rem;
+        line-height: 2rem;
+        padding-left: 2rem;
+        margin-left: 1rem;
+    }
+    .ordered-list {
+        font-size: 1rem;
+        padding-left: 1rem;
+        margin: 0 1rem 1rem 1rem;
+    }
+    #nutrition-desc {
+        font-size: 1rem;
+        margin: 2rem;
+    }
+    .row {
+        margin: 1rem 1rem 1rem 2.5rem;
+        font-size: 1rem;
+    }
 }
