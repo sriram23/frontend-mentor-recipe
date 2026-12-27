@@ -37,12 +37,16 @@
 
 body {
     font-size: var(fontSize);
+    background: var(--stone150);
 }
 
 .main-container {
     max-width: var(--desktop);
     min-height: 100vh;
-    margin: 2rem;
+    margin: 2rem auto;
+    border-radius: 2rem;
+    padding: 2rem;
+    background: var(--white);
 }
 
 .banner-image {
@@ -60,5 +64,88 @@ body {
 #meal-description {
     font-size: 2.1rem;
     font-family: var(--fontOutfit);
-    color: var(--stone900);
+    color: var(--stone600);
+}
+
+#prep-time-container {
+    background: var(--rose50);
+    border-radius: 1rem;
+    padding: 2rem;
+    font-family: var(--fontOutfit);
+}
+#prep-title {
+    color: var(--rose800);
+    font-size: 3rem;
+    font-weight: var(--weight600);
+}
+
+.prep-list {
+    font-size: 2.5rem;
+    color: var(--stone600);
+    line-height: 5rem;
+    padding-left: 4rem;
+}
+
+.prep-list::marker {
+    color: var(--rose800);
+}
+
+.section-title {
+    font-family: var(--fontYoungSerif);
+    font-size: 4rem;
+    font-weight: var(--weight400);
+    color: var(--brown800);
+}
+
+.ingredient-list {
+    font-family: var(--fontOutfit);
+    font-size: 2.25rem;
+    color: var(--stone600);
+    line-height: 5rem;
+    padding-left: 4rem;
+}
+
+.ordered-list {
+    font-family: var(--fontOutfit);
+    font-size: 2.1rem;
+    color: var(--stone600);
+    padding-left: 4rem;
+    margin-bottom: 1rem;
+}
+
+.ordered-list::marker {
+    color: var(--brown800);
+    font-weight: var(--weight700);
+}
+
+#nutrition-desc {
+    font-size: 2.1rem;
+    font-family: var(--fontOutfit);
+    color: var(--stone600);
+}
+
+.row {
+    border-bottom: 1px solid var(--stone600);
+    padding: 1rem 1rem 1rem 2.5rem;
+    display: flex;
+    justify-content: space-between;
+    font-family: var(--fontOutfit);
+    font-size: 2rem;
+}
+
+.row:last-child {
+    border-bottom: unset;
+}
+
+.table-key {
+    flex: 1;
+    color: var(--stone600);
+    padding-left: 1rem;
+}
+
+.table-value {
+    color: var(--brown800);
+    font-weight: var(--weight700);
+    text-align: left;
+    flex: 1;
 }
