@@ -1,0 +1,36 @@
+/* Variables */
+
+@font-face {
+    font-family: "Young Serif";
+    src: url("./assets/fonts/young-serif/YoungSerif-Regular.ttf");
+}
+
+@font-face {
+    font-family: "Outfit";
+    src: url("./assets/fonts/outfit/Outfit-VariableFont_wght.ttf");
+}
+
+:root {
+    --mobile: 375px;
+    --desktop: 1440px;
+
+    --white: hsl(0, 0%, 100%);
+    --stone100: hsl(30, 54%, 90%);
+    --stone150: hsl(30, 18%, 87%);
+    --stone600: hsl(30, 10%, 34%);
+    --stone900:  -hsl(24, 5%, 18%);
+
+    --brown800: hsl(14, 45%, 36%);
+
+    --rose800: hsl(332, 51%, 32%);
+    --rose50: hsl(330, 100%, 98%);
+
+    --fontSize: 16px;
+
+    --fontYoungSerif: "Young Serif";
+    --fontOutfit: "Outfit";
+
+    --weight400: 400;
+    --weight600: 600;
+    --weight700: 700;
+}
