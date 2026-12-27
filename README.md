@@ -22,7 +22,7 @@ This is a solution to the [Recipe page challenge on Frontend Mentor](https://www
 ![Receipe Desktop](./screenshots/desktop-view.png)
 
 #### Mobile View
-![alt text](./screenshots/mobile-view.png)
+![Receipe Mobile](./screenshots/mobile-view.png)
 
 ### Links
 

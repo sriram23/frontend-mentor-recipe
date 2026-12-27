@@ -38,6 +38,8 @@
 body {
     font-size: var(--fontSize);
     background: var(--stone150);
+    margin: unset;
+    padding: unset;
 }
 
 .main-container {
